@@ -5,7 +5,7 @@
 Production-grade Rails i18n toolchain. Built at
 [Bobadilla Technologies](https://github.com/bobadilla-tech) and running in
 production across multiple client apps, including
-[Requiems API](https://requiems.xyz).
+[Requiems API](https://requiemsapi.com).
 
 Full replacement for `i18n-tasks` write commands, plus capabilities it lacks:
 
